@@ -1,0 +1,13 @@
+[project]
+name = "sap-migration-recon"
+version = "1.0.0"
+description = "Prove that an SAP data migration arrived: every record, every cent."
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

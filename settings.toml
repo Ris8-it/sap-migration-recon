@@ -1,0 +1,12 @@
+# What counts as a difference, and what blocks the go-live.
+# Money is in cents, so nothing here depends on floating point.
+
+[tolerance]
+amount_cents = 5          # an item this close is rounding, reported as info
+
+[signoff]
+max_critical = 0
+max_high = 0
+max_medium = 5            # accepted only with a named owner
+clearing_cents = 100      # what may stay on the migration clearing account
+unexplained_cents = 0     # every cent of difference needs a finding behind it
